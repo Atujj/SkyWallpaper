@@ -2,7 +2,7 @@
 
 A macOS live wallpaper that turns your desktop into an interactive aircraft-tracking map. SkyWallpaper uses a Spring Boot backend to retrieve aircraft state data from the OpenSky Network API, serves an interactive Leaflet map, and displays that map as a desktop-level window through a native Swift application.
 
-![SkyWallpaper Desktop Preview](ss/wallpaper-preview.png)
+![SkyWallpaper Desktop Preview](screenshots/wallpaper-preview.png)
 
 > **Project Status:** Personal project / Active Development. API availability and aircraft coverage depend on the upstream data provider, its access limits, and the selected map area.
 
