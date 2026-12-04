@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>SkyWallpaper</title>
+
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+
+<body>
+
+<div class="app">
+
+
+    <!-- Top bar -->
+
+    <header class="top-bar">
+
+        <div class="brand">
+
+            <span class="brand-icon">
+                ✈
+            </span>
+
+            <div>
+
+                <h1>
+                    SKY WALLPAPER
+                </h1>
+
+                <span>
+                    LIVE AIRCRAFT TRACKING
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <div class="live-status">
+
+    <span
+        id="liveDot"
+        class="live-dot"
+    ></span>
+
+    <span id="liveText">
+        CONNECTING
+    </span>
+
+</div>
+
+        <button id="fullscreenBtn">
+    ⛶
+</button>
+
+    </header>
+
+
+    <!-- Map -->
+
+    <main id="map"></main>
+
+
+    <!-- Bottom control panel -->
+
+    <div class="control-panel">
+
+
+        <div class="info-item">
+
+            <span class="info-label">
+                LOCATION
+            </span>
+
+            <strong id="location">
+                Select a location
+            </strong>
+
+        </div>
+
+
+        <div class="divider"></div>
+
+
+        <div class="info-item">
+
+            <span class="info-label">
+                RADIUS
+            </span>
+
+            <select id="radius">
+
+                <option value="25">
+                    25 km
+                </option>
+
+                <option
+                    value="50"
+                    selected
+                >
+                    50 km
+                </option>
+
+                <option value="100">
+                    100 km
+                </option>
+
+                <option value="200">
+                    200 km
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <div class="divider"></div>
+
+
+        <div class="info-item aircraft-count">
+
+            <span class="info-label">
+                AIRCRAFT
+            </span>
+
+            <strong id="aircraftCount">
+                0
+            </strong>
+
+        </div>
+
+        <div class="divider"></div>
+
+<div class="info-item">
+
+    <span class="info-label">
+        UPDATED
+    </span>
+
+    <strong id="lastUpdate">
+        --
+    </strong>
+
+</div>
+
+
+    </div>
+
+</div>
+
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/sockjs-client@1/dist/sockjs.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/@stomp/stompjs@7/bundles/stomp.umd.min.js"></script>
+
+<script src="app.js"></script>
+
+</body>
+
+</html>

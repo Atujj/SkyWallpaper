@@ -1,0 +1,39 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDEs and editors
+.idea/
+.vscode/
+*.iml
+*.swp
+
+# Java / Maven
+**/target/
+**/build/
+*.class
+
+# Swift / Xcode
+**/.build/
+**/DerivedData/
+**/xcuserdata/
+**/.swiftpm/xcode/
+
+# Bundled Chromium/JCEF runtime (download/build separately when needed)
+desktop/jcef-bundle/
+
+# Logs and local runtime files
+*.log
+logs/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+**/application-local.properties
+**/application-secret.properties
+
+# OS / archive leftovers
+__MACOSX/
+*.zip
